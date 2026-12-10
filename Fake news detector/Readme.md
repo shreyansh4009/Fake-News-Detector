@@ -349,24 +349,15 @@ The system can be extended with:
 
 **Feature Extraction:** TF-IDF
 
-**Course:** B.Tech — Computer Science & Engineering (Data Science)
 
 ---
 
 ## 👨‍💻 Author
 
-### ANURAG VERMA 
+### SHREYANSH SINGH
 
-B.Tech — Computer Science & Engineering (Data Science)
 
----
 
 ## ⭐ Support
 
 If you find this project useful, consider giving the repository a ⭐ on GitHub.
-
----
-
-## 📄 License
-
-This project is intended for educational and academic purposes.
